@@ -25,7 +25,7 @@ Tcode :STC01
 ![image](https://user-images.githubusercontent.com/12990241/191636480-5f9cf6d7-8a97-49e6-8bfc-0768912d6241.png)
 
 Activation of SAP NetWeaver Gateway 
-![image](https://user-images.githubusercontent.com/12990241/191637130-818812d8-ef79-4f7b-812c-67608ac7b321.png)
+![image](https://user-images.githubusercontent.com/12990241/191638150-8709706c-921f-4a3d-94f1-de9b20754a54.png)
 
 
 
