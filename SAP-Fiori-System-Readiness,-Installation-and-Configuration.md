@@ -1,7 +1,9 @@
-**Role:** Architect, Lead, Go-to person for Fiori.
+**Role:** 
+Architect, Lead, Go-to person for Fiori.
 
 
-**Technologies/SW Version:** ERP Release 2005 SP32(01/2020) | SAP NETWEAVER 7.5 17 (02/2020) | HANA Database HDB 2.00.059.04.165579 | SAP FIORI FRONT-END SERVER 5.0 (01/2019) | EHP8 FOR SAP ERP 6.0 14 (03/2020)
+**Technologies/SW Version:** 
+ERP Release 2005 SP32(01/2020) | SAP NETWEAVER 7.5 17 (02/2020) | HANA Database HDB 2.00.059.04.165579 | SAP FIORI FRONT-END SERVER 5.0 (01/2019) | EHP8 FOR SAP ERP 6.0 14 (03/2020)
 
 
 **Tasks**
