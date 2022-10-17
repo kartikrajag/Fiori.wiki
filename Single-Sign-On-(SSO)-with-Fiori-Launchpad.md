@@ -5,7 +5,9 @@ Configuration of single sign on (SSO) with Fiori Launchpad and PingID as the Ide
  2. The reader can log in successfully to PingID and has administration rights to create SAML Apps
  3. SAP Fiori Launchpad has already been configured and working with SSL.
 
+## Below two SICF services needs to be activated, if already not active
+### Common Domain Cookie external service
+### SAML 2.0 End Point
 
+![image](https://user-images.githubusercontent.com/12990241/196275059-723b5d8b-f399-43da-9c72-2dbf93d81182.png)
 
-
-![image](https://user-images.githubusercontent.com/12990241/196267774-910f7333-14fe-4776-a384-5dcb9a46a27b.png)
