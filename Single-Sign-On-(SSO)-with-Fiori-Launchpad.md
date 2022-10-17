@@ -11,3 +11,4 @@ Configuration of single sign on (SSO) with Fiori Launchpad and PingID as the Ide
 
 ![image](https://user-images.githubusercontent.com/12990241/196275059-723b5d8b-f399-43da-9c72-2dbf93d81182.png)
 
+## Configuring SAML on SAP Fiori
