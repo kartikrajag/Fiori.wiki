@@ -6,7 +6,6 @@ Configuration of single sign on (SSO) with Fiori Launchpad and PingID as the Ide
  3. SAP Fiori Launchpad has already been configured and working with SSL.
 
 ## Below Parameters needs to be configured in Fiori System
-
 <html xmlns:v="urn:schemas-microsoft-com:vml"
 xmlns:o="urn:schemas-microsoft-com:office:office"
 xmlns:x="urn:schemas-microsoft-com:office:excel"
