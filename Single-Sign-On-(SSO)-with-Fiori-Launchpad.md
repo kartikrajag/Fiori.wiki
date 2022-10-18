@@ -161,10 +161,11 @@ rdisp/autothtime | Yes | 60 | 60 | Parameter   : rdisp/autothtime     Short text
 </html>
 
 
-## Below two SICF services needs to be activated, if already not active
+## Below  SICF services needs to be activated, if already not active
  **Common Domain Cookie external service**
  **SAML 2.0 End Point**
 
 ![image](https://user-images.githubusercontent.com/12990241/196275059-723b5d8b-f399-43da-9c72-2dbf93d81182.png)
+![image](https://user-images.githubusercontent.com/12990241/196489316-fa575318-0712-4247-a701-dc59ca5bd652.png)
 
 ## Configuring SAML on SAP Fiori
