@@ -19,6 +19,14 @@ xmlns="http://www.w3.org/TR/REC-html40">
 href="file:///C:/Users/X281988/AppData/Local/Temp/msohtmlclip1/01/clip.htm">
 <link rel=File-List
 href="file:///C:/Users/X281988/AppData/Local/Temp/msohtmlclip1/01/clip_filelist.xml">
+<!--[if !mso]>
+<style>
+v\:* {behavior:url(#default#VML);}
+o\:* {behavior:url(#default#VML);}
+x\:* {behavior:url(#default#VML);}
+.shape {behavior:url(#default#VML);}
+</style>
+<![endif]-->
 <style>
 <!--table
 	{mso-displayed-decimal-separator:"\.";
@@ -34,9 +42,7 @@ col
 br
 	{mso-data-placement:same-cell;}
 td
-	{padding-top:1px;
-	padding-right:1px;
-	padding-left:1px;
+	{padding:0px;
 	mso-ignore:padding;
 	color:black;
 	font-size:12.0pt;
@@ -91,6 +97,16 @@ td
 	font-family:Arial, sans-serif;
 	mso-font-charset:0;
 	border:.5pt solid windowtext;}
+.xl72
+	{font-weight:700;
+	text-align:center;
+	border-top:none;
+	border-right:.5pt solid windowtext;
+	border-bottom:none;
+	border-left:.5pt solid windowtext;
+	background:#BFBFBF;
+	mso-pattern:black none;
+	white-space:normal;}
 -->
 </style>
 </head>
@@ -99,26 +115,29 @@ td
 
 
 
-Parameter   Name | Dynamic Parameter | Default   Value | Required Value | Description
--- | -- | -- | -- | --
-login/create_sso2_ticket | Yes | 3 | 2 | Permit   generation of SSO tickets     Parameter Description     You can use Single Sign-On (SSO) tickets to allow SSO between SAP systems,   and even beyond to non-SAP systems. An SSO ticket can be a logon ticket or an   assertion ticket. The logon ticket is transferred as a cookie with the name   MYSAPSSO2. The assertion ticket is transferred as an HTTP header variable   with the name MYSAPSSO2. Note that this requires additional configuration   steps for the issuing and accepting systems.          The issuing system should permit the generation of an SSO ticket     •login/create_sso2_ticket = 1 : SSO ticket including certificate     •login/create_sso2_ticket = 2 : SSO ticket without certificate     •login/create_sso2_ticket = 3 : Generate only assertion tickets          The SSO tickets are significantly smaller without the certificate.     Who is permitted to make changes?     Customer     Are other parameters affected or dependent?     • login/ticket_expiration_time     • login/ticket_only_by_https     • login/ticket_only_to_host          These parameters affect only logon tickets.     They do not affect assertion tickets.     Values allowed
+Parameter   Name | Dynamic Parameter | Default   Value | Required Value | Description | After change
+-- | -- | -- | -- | -- | --
+login/create_sso2_ticket | Yes | 3 | 2 | Permit   generation of SSO tickets     Parameter Description     You can use Single Sign-On (SSO) tickets to allow SSO between SAP systems,   and even beyond to non-SAP systems. An SSO ticket can be a logon ticket or an   assertion ticket. The logon ticket is transferred as a cookie with the name   MYSAPSSO2. The assertion ticket is transferred as an HTTP header variable   with the name MYSAPSSO2. Note that this requires additional configuration   steps for the issuing and accepting systems.          The issuing system should permit the generation of an SSO ticket     •login/create_sso2_ticket = 1 : SSO ticket including certificate     •login/create_sso2_ticket = 2 : SSO ticket without certificate     •login/create_sso2_ticket = 3 : Generate only assertion tickets          The SSO tickets are significantly smaller without the certificate.     Who is permitted to make changes?     Customer     Are other parameters affected or dependent?     • login/ticket_expiration_time     • login/ticket_only_by_https     • login/ticket_only_to_host          These parameters affect only logon tickets.     They do not affect assertion tickets.     Values allowed |   |   |   |   |   |  
+ 
+  |   |  
+ 
 login/accept_sso2_ticket | Yes | 1 | 1 |  
-login/ticketcache_entries_max | No | 1000 | 1000 |  
-login/ticketcache_off | No | 0 | 0 |  
-login/ticket_only_by_https | Yes | 0 | 0 |  
-icf/set_HTTPonly_flag_on_cookies | Yes | 3 | 3 |  
-icf/user_recheck | Yes | 0 | 0 |  
-http/security_session_timeout | Yes | 1800 | 1800 |  
-http/security_context_cache_size | No | 2500 | 2500 |  
-rdisp/plugin_auto_logout | Yes | 1800 | 1800 |  
-rdisp/autothtime | Yes | 60 | 60 |  
+login/ticketcache_entries_max | No | 1000 | 1000 |   |  
+login/ticketcache_off | No | 0 | 0 |   |  
+login/ticket_only_by_https | Yes | 0 | 0 |   |  
+icf/set_HTTPonly_flag_on_cookies | Yes | 3 | 3 |   |  
+icf/user_recheck | Yes | 0 | 0 |   |  
+http/security_session_timeout | Yes | 1800 | 1800 |   |  
+http/security_context_cache_size | No | 2500 | 2500 |   |  
+rdisp/plugin_auto_logout | Yes | 1800 | 1800 |   |  
+rdisp/autothtime | Yes | 60 | 60 |   |  
+  |   |   |   |   |  
 
 
 
 </body>
 
 </html>
-
 
 
 
