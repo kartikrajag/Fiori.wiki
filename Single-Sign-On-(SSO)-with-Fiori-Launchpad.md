@@ -7,7 +7,6 @@ Configuration of single sign on (SSO) with Fiori Launchpad and PingID as the Ide
 
 ## Below Parameters needs to be configured in Fiori System
 
-![image](https://user-images.githubusercontent.com/12990241/196456416-c5623e82-a28b-4467-ae01-fdd2e95332e1.png)
 
 ## Below two SICF services needs to be activated, if already not active
  **Common Domain Cookie external service**
