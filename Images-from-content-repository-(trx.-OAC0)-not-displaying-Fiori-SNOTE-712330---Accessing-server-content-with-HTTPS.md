@@ -1,12 +1,18 @@
+# Open Text VIM components
 
+## Archiving
+## VIM
+## OCR
+Invoice=> Archiving=> OCR ( server extraction, Optical CORRECTIVE RECOGNITION, IES)
+Arching is done, imaging should be
+Archiving was not working, http was changed to https, Archiving started 
+On GUI and Fiori site not visible.
 
+Trx. /n/opt/vim_va2
+![image](https://user-images.githubusercontent.com/12990241/196525438-f92f3e30-1fcc-48f6-8949-7eae342fdddf.png)
 
-
-
-
-
-
-
+Trx. OAC0
+![image](https://user-images.githubusercontent.com/12990241/196526760-23008ef2-85a8-4d01-86c8-c2020bac2656.png)
 
 
 
