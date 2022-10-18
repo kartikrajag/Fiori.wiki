@@ -11,18 +11,18 @@ Configuration of single sign on (SSO) with Fiori Launchpad and PingID as the Ide
 <!--StartFragment-->
 
 Parameter Name | Dynamic parameter | Default Value | Required Value
--- | -- | -- | --
-login/create_sso2_ticket | Yes | 3 | 2
-login/accept_sso2_ticket | Yes | 1 | 1
-login/ticketcache_entries_max | No | 1000 | 1000
-login/ticketcache_off | No | 0 | 0
-login/ticket_only_by_https | Yes | 0 | 0
-icf/set_HTTPonly_flag_on_cookies | Yes | 3 | 3
-icf/user_recheck | Yes | 0 | 0
-http/security_session_timeout | Yes | 1800 | 1800
-http/security_context_cache_size | No | 2500 | 2500
-rdisp/plugin_auto_logout | Yes | 1800 | 1800
-rdisp/autothtime | Yes | 60 | 60
+-- | -- | -- | -- |
+login/create_sso2_ticket | Yes | 3 | 2 |
+login/accept_sso2_ticket | Yes | 1 | 1 |
+login/ticketcache_entries_max | No | 1000 | 1000 |
+login/ticketcache_off | No | 0 | 0 |
+login/ticket_only_by_https | Yes | 0 | 0 |
+icf/set_HTTPonly_flag_on_cookies | Yes | 3 | 3 |
+icf/user_recheck | Yes | 0 | 0 |
+http/security_session_timeout | Yes | 1800 | 1800 |
+http/security_context_cache_size | No | 2500 | 2500 |
+rdisp/plugin_auto_logout | Yes | 1800 | 1800 |
+rdisp/autothtime | Yes | 60 | 60 |
 
 <!--EndFragment-->
 </body>
