@@ -49,3 +49,19 @@ Browser
 Documents are often displayed directly in the browser or in place in the HTML control. The relevant browser settings must allow HTTPS. You may have to distribute certificates for HTTPS access.
 External viewers
 If you are using external viewers that access the documents with a URL, they must also be HTTPS-enabled.
+
+Check the Secure Communication Setup (HTTPS)
+To be able to successfully use HTTPS, the following components must be HTTPS enabled:
+
+The ABAP system (see SAP Note [712330](https://service.sap.com/~form/handler?_APP=01100107900000000342&_EVENT=REDIR&_NNUM=712330))
+The Web Dispatcher (see [Configuring the SAP Web Dispatcher to Support SSL ](http://help.sap.com/saphelp_nw70ehp2/helpdata/en/49/3db10a19341067e10000000a42189c/frameset.htm))
+Your document repository
+To HTTPS-enable the communication to your repository, proceed as follows in the detail view of transaction OAC0:
+
+Enter %HTTPS into the transaction field and press enter. The additional fields HTTPS on frontend and HTTP on backend are displayed.
+Set both fields to HTTPS possible and enter an SSL Port Number, if you use another port than the 443 standard.
+
+Check the Logon Data
+Start transaction SICF.
+Double-click the service /sap/bc/contentserver.
+Change to the Logon Data tab page and check the data.
