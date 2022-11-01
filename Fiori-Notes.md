@@ -26,17 +26,21 @@ Conversation AI : Natural LanguageChotBot
 ****** Development Tools ******
 SaP Fiori Apps
 
-SAP Fiori App Reference Library: based ECC or S/4 HAna or cloud or underlying db
+SAP Fiori App Reference Library: based ECC or S/4 Hana or cloud or underlying db
 Simple:
 SAP Business Application Studio: S/4 HANA Extensions : multi cloud, no need to install
 Local IDE :
 Libraries, UI Elements, pre-built, some control ,... annotation, common control
 Fiori Element s: library build on SAP UI5, low code, no-code
 
+https://fioriappslibrary.hana.ondemand.com/sap/fix/externalViewer/#
 
 
 
-
+********** Courses ***********
+SAP Fiori Overview: Design, Develop and Deploy: https://open.sap.com/courses/fiori3/items/1ijMLJKf9isBLCTiiK7p52
+SAP Fiori for iOS - An Introduction: https://open.sap.com/courses/ios1
+Understanding SAP Fiori Launchpad : https://open.sap.com/courses/fiops1
 
 
 
