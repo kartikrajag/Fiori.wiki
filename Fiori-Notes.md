@@ -53,6 +53,62 @@ Three focus areas of SAP Fiori 3 : Consistent || Intelligent || Integrated | use
 Fiori Floorplans: List Reports, Object Page, Overview Page, Analytical List Page, Flexible Layout
 Integration: S/4 HANA Cloud, SAP Concur, SAP SuccessFactors, SAP Analytics Cloud, SAP Ariba, SAP Fieldglass
 Fiori Design Guidelines : https://experience.sap.com/fiori-design/
+Embedded Analytics : Analytics on entry pages, Analytics inside transactional and workflow applications
+Fiori Building Blocks : 
+UI Elements :  Button, dropdown list
+Controls : 
+Patterns: Responsive Table, Filter bar, Upload collection
+Floorplans : Overview page, List report, Object page, Analytical List page, Wizard , Initial Page, Dynamic Page ( Expanded Header, Collapsed Header)
+             Flexible Column Layout( 1 column, 2 columns, 3 columns)
+Layouts : Dynamic Page - Semantic Page, comparison Pattern, Multi-Instance, Letterboxing, Draft handling, Edit Flow (Local edit mainpage-> Reference Item; Global Edit flow main page -> <- subitem)
+Gestures
+Colors
+Typography
+Concepts
+Situation handling : XS(Indicators) S(title, date&description; M( context, simple action) , L(extended context, Solution proposals)
+Message handling: I, E S, Alert, Confirmation,List of Messages
+Notifications: sidebar , bell Icon with count
+
+Hands On design 
+Create persona : To be able to effectively manage my supplier portfolio and execute my category strategy, I need all relevant information accessible in one place - easy to consume from everywhere and always upto date.
+Firstname Lastname
+Buyer, responsible for , Southwest 
+About:  nn Years old
+        Married, 2 children
+        nn years of eperience
+        Travels 30%
+        Likes Photography,modern art
+Works with
+      Local strategic/tactical buyer and other ELBS
+
+JOB RESPONSIBILITIES
+PAIN POINTS
+MAIN GOALS
+NEEDS
+** Hands on Design **
+What is the users main task?
+▪ How often does that task come up?
+▪ How complicated is the task?
+▪ What data is needed to accomplish that task?
+▪ How much data can be expected?
+
+ROUTINE TASK: Process-driven activities or exceptions that happen on a regular basis and are quick to handle.
+REACTIVE TASK: Reactive incident resolutions (aka “firefighting”) based on an external trigger.
+MONITORING TASK: KPI, measure, or status-driven monitoring of the specific domain, as well as information absorption activities with open results.
+ANALYTICAL TASK: Root cause analysis and data mining with open results. Basis for strategic planning and forecasting activities.
+EXPERT TASK: Planning activities and complex exception handling, as well as design and system configuration activities.
+Icon Explorer: https://sapui5.hana.ondemand.com/test-resources/sap/m/demokit/iconExplorer/webapp/index.html#/overview/SAP-icons/
+Icons: Pixel based & Font based
+UI Theme desinger
+UI5 Web Components home page: https://sap.github.io/ui5-webcomponents
+Card Explorer: https://ui5.sap.com
+OpenUI5: https://openui5.org
+Accelerating App Development with SAP Fiori Elements
+        
+
+
+
+
 
 
 
