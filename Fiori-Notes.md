@@ -144,6 +144,9 @@ Developing Web Apps with SAPUI5: https://open.sap.com/courses/ui51
 Different degrees of effort required to set up SAP Fiori launchpad for one product:
 On-premise products: Introduction to Mobile Solution Development :https://open.sap.com/courses/mobile1
 
+**** TBD ****
+1. [Rapid Content Activation on Fiori: Services, Roles, Tiles, Catalogs, Odata, UI5](https://blogs.sap.com/2019/03/16/fiori-for-s4hana-new-rapid-content-activation-on-s4hana-1809-1709-part-4-customize-transport/) : Is it available on ECC?
+2. [Launchpad Content Manager](https://blogs.sap.com/2019/07/22/new-sap-fiori-launchpad-content-manager-tool-available-for-s4hana-1709-and-1809-customers/)
 
 
 
