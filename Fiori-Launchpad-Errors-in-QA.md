@@ -1,5 +1,5 @@
 
-1. In QA Launchpad shows Errors in some Apps 
+1. In QA Fiori Launchpad is showing errors in some of the Apps due to Some services are not active/ System Aliases are not created,...etc
    
 ![image](https://user-images.githubusercontent.com/12990241/200356001-a09ebcb2-2011-46ac-8e67-d8e4c3171f53.png)
 The debug shows some SICF services are not active, activated those services, but still it shows erorrs
