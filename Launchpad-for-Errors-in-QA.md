@@ -8,5 +8,9 @@ The debug shows some SICF services are not active, activated those services, but
    ![image](https://user-images.githubusercontent.com/12990241/200354489-6379f586-5537-448a-b174-3be5d8b74918.png)
 3. Now getting error: Fiori QA FSE:/IWFND/ERROR_LOG   
    ![image](https://user-images.githubusercontent.com/12990241/200355027-3cdea27e-8530-4f41-b62e-92a20db49b6f.png)
-  
+  The client settings of your productive client do not allow changes of client-specific objects. As a result you find that table /IWFND/V_DFSYAL can not be maintained. Opening the productive client to allow changes is usually not an option.
+4. System Aliases (table SM30: /IWFND/V_DFSYAL)
+    ![image](https://user-images.githubusercontent.com/12990241/200370833-b5270c62-1a14-4d1d-b450-af55fa29c6ff.png)
+5. SPRO configuration
+   ![image](https://user-images.githubusercontent.com/12990241/200371729-e04a0246-94d2-421e-9313-ab3f4c143e77.png)
 
