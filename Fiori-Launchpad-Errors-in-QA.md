@@ -16,7 +16,9 @@ The debug shows some SICF services are not active, activated those services, but
 
 6. System Alease is not maintained in table but maintained in /IWFND/C_MGDEAM  
    ![image](https://user-images.githubusercontent.com/12990241/200649924-84a20191-a984-4201-b18f-798c779fae87.png)
-7. This can be only manual activity; because it refers to RFC destination which is system dependent, otherwise we have to create multiple RFCs from DEV
+7. This can be only manual activity in DEV FSE; because it refers to RFC destination which is system dependent, otherwise we have to create multiple RFCs from DEV
+    ![image](https://user-images.githubusercontent.com/12990241/200654596-f3ecf2d1-fa1b-4228-bdc4-7ff745eaeeba.png)
+
     
-![image](https://user-images.githubusercontent.com/12990241/200653525-61b630e7-aab6-40da-ab4d-c1f859029d55.png)
+
 
