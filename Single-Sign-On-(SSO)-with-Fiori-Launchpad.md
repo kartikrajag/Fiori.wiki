@@ -169,3 +169,11 @@ rdisp/autothtime | Yes | 60 | 60 | Parameter   : rdisp/autothtime     Short text
 ![image](https://user-images.githubusercontent.com/12990241/196489316-fa575318-0712-4247-a701-dc59ca5bd652.png)
 
 ## Configuring SAML on SAP Fiori
+1. Make user your SML2 service URL is working and all SICF services are activated
+   The system is attempting to execute the following program or display the following file:
+    https://yyyyy.zzzzz.com:nnnn/sap/bc/webdynpro/sap/saml2
+    Some below services needs to be active in order to work above URL
+    ![image](https://user-images.githubusercontent.com/12990241/201163429-77e20561-191d-4104-81e3-43fbed394bbf.png)
+     Some of these as well ( all those active)
+    ![image](https://user-images.githubusercontent.com/12990241/201163615-4ebb9796-928b-4f8a-aa75-647793d5c0b9.png)
+
