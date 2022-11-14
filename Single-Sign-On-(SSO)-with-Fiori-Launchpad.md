@@ -178,6 +178,7 @@ rdisp/autothtime | Yes | 60 | 60 | Parameter   : rdisp/autothtime     Short text
     ![image](https://user-images.githubusercontent.com/12990241/201163615-4ebb9796-928b-4f8a-aa75-647793d5c0b9.png)
 2. Launch SAML2 and maintain below values
    ![image](https://user-images.githubusercontent.com/12990241/201189539-6d69772b-1a58-46e4-ab28-90a573a9cf47.png)
-   
+   ![image](https://user-images.githubusercontent.com/12990241/201207967-c6022986-dc55-429c-a508-c53e69e4d67c.png)
+
     
 
