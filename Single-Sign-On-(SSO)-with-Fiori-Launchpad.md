@@ -179,6 +179,8 @@ rdisp/autothtime | Yes | 60 | 60 | Parameter   : rdisp/autothtime     Short text
 2. Launch SAML2 and maintain below values
    ![image](https://user-images.githubusercontent.com/12990241/201189539-6d69772b-1a58-46e4-ab28-90a573a9cf47.png)
    ![image](https://user-images.githubusercontent.com/12990241/201207967-c6022986-dc55-429c-a508-c53e69e4d67c.png)
+Error while downloading the metafile from SAML2 
+![image](https://user-images.githubusercontent.com/12990241/201705177-13aa87f9-1644-499a-acef-5d7b405dc4a5.png)
 
     
 
