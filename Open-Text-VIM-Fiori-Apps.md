@@ -20,3 +20,4 @@ The WebUI retrieves data from the technical service /OTX/PF05_DATA comes withthe
 2. 
 
 # Backend Server Configuration
+1. Activate service /OTX/PF05_DATA in Back-End in tcode /IWFND/MAINT_SERVICE 
