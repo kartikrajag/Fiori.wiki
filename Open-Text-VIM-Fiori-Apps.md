@@ -17,7 +17,13 @@ The WebUI retrieves data from the technical service /OTX/PF05_DATA comes withthe
 # Front End Server Configuration for these apps:
 1. Check whether Backed system is active in FSE in tcode /IWFND/MAINT_SERVICE
 ![image](https://user-images.githubusercontent.com/12990241/201762709-6589b5bc-3780-4d00-9e96-75505a6ca6d3.png)
-2. 
+2. Import all the foreign transports( from Open Text): a). Adm: Lpd Content DA5K900613 b). 20.4 SPS2 - Lpd Content_D9XK900293
+   c). 21.4 Foundtion: LPad Contnt-Copy DA5K900788
+3. Import Semantic objects from view /UI2/V_SEMOBJC
+    ![image](https://user-images.githubusercontent.com/12990241/202022325-0ef8bdee-03f3-4d6c-aed0-cdd66fef772e.png)
+
+
 
 # Backend Server Configuration
 1. Activate service /OTX/PF05_DATA in Back-End in tcode /IWFND/MAINT_SERVICE 
+2. Check the configuration in /OTX/PF00_IMG
