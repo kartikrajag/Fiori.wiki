@@ -19,8 +19,8 @@ The debug shows some SICF services are not active, activated those services, but
 7. This can be only manual activity in DEV FSE; because it refers to RFC destination which is system dependent, otherwise we have to create multiple RFCs from DEV
     ![image](https://user-images.githubusercontent.com/12990241/200654596-f3ecf2d1-fa1b-4228-bdc4-7ff745eaeeba.png)
 8. Maintain System Aliases without client open in PROD.
-   
-![image](https://user-images.githubusercontent.com/12990241/200655607-d9779580-5ea2-47c1-9475-f861a8d9591f.png)
+   ![image](https://user-images.githubusercontent.com/12990241/200655607-d9779580-5ea2-47c1-9475-f861a8d9591f.png)
+
 
 
 
