@@ -20,7 +20,14 @@ The debug shows some SICF services are not active, activated those services, but
     ![image](https://user-images.githubusercontent.com/12990241/200654596-f3ecf2d1-fa1b-4228-bdc4-7ff745eaeeba.png)
 8. Maintain System Aliases without client open in PROD. (We chose to create TRs in QA and PROD)
    ![image](https://user-images.githubusercontent.com/12990241/200655607-d9779580-5ea2-47c1-9475-f861a8d9591f.png)
-
+9. Check Semantic Object
+10. Maintain below tables from Config.
+       /UI2/VC_ALIASCAT
+       /UI2/VC_SYSALIAS
+       /UI2/V_ALIASCAT
+       /UI2/V_ALIASMAP
+       /UI2/V_SYSALIAS
+11.
 
 
 
