@@ -22,11 +22,15 @@ The debug shows some SICF services are not active, activated those services, but
    ![image](https://user-images.githubusercontent.com/12990241/200655607-d9779580-5ea2-47c1-9475-f861a8d9591f.png)
 9. Check Semantic Object
 10. Maintain below tables from Config.
-       /UI2/VC_ALIASCAT
-       /UI2/VC_SYSALIAS
+       /UI2/V_SYSALIAS
        /UI2/V_ALIASCAT
        /UI2/V_ALIASMAP
-       /UI2/V_SYSALIAS
+
+       /UI2/VC_ALIASCAT
+       /UI2/VC_SYSALIAS
+       
+       
+      
 11. The Services related to the three OT apps  
       ![image](https://user-images.githubusercontent.com/12990241/203191774-8a6c35f3-c338-4563-bee1-b21ef0a7d2a5.png)
 12. Catalogs Maintained: /ui2/flpcm_cust
@@ -35,7 +39,8 @@ The debug shows some SICF services are not active, activated those services, but
      FIORI_BACKEND
      U_VIM_ENDUSER
      VIM_GEN_ROLE
-14. Issue 
+14. Issue Transaction not displayed
+
 ![image](https://user-images.githubusercontent.com/12990241/208947813-889dbebb-79f0-4d08-9b19-fdba673e0ff6.png)
 
     
