@@ -31,6 +31,14 @@ The debug shows some SICF services are not active, activated those services, but
       ![image](https://user-images.githubusercontent.com/12990241/203191774-8a6c35f3-c338-4563-bee1-b21ef0a7d2a5.png)
 12. Catalogs Maintained: /ui2/flpcm_cust
     ![image](https://user-images.githubusercontent.com/12990241/203195631-2b39a733-5e64-4ad7-b718-3a6f2ee47962.png)
+13. Assign Below Roles to mitigate Errors on FLP
+     FIORI_BACKEND
+     U_VIM_ENDUSER
+     VIM_GEN_ROLE
+14. Issue 
+![image](https://user-images.githubusercontent.com/12990241/208947813-889dbebb-79f0-4d08-9b19-fdba673e0ff6.png)
+
+    
 
 
       
