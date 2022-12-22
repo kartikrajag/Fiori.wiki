@@ -43,7 +43,11 @@ The debug shows some SICF services are not active, activated those services, but
 
 ![image](https://user-images.githubusercontent.com/12990241/208947813-889dbebb-79f0-4d08-9b19-fdba673e0ff6.png)
 
+15. Activate Service : SUI_TM_MM_APP (Mass Maintenance App Target Mapping)
+16. App Descriptors: Preselection : Run Service L: https://swamf1ci.swacorp.com:8171/sap/bc/webdynpro/sap/sui_tm_mm_app
+17. Run Tcode: /UI2/APPDESC_GET
     
+![image](https://user-images.githubusercontent.com/12990241/209077755-0c012660-c4f3-457e-858c-e24e9c883030.png)
 
 
       
