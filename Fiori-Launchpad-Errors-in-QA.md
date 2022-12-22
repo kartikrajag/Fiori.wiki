@@ -48,6 +48,13 @@ The debug shows some SICF services are not active, activated those services, but
 17. Run Tcode: /UI2/APPDESC_GET
     
 ![image](https://user-images.githubusercontent.com/12990241/209077755-0c012660-c4f3-457e-858c-e24e9c883030.png)
+18. Tiles with Tcodes are showing error : swame5ci.swacorp.com sent an invalid response.
+    Even though HTTPS RFC and their System Aliases are maintained .
+    It showing Error in /IWFND/APPS_LOG on Front End server
+![image](https://user-images.githubusercontent.com/12990241/209078753-75399d36-3370-4ec3-a783-27f6b439d5d6.png)
+
+19. 
+
 
 
       
