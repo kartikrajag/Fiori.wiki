@@ -30,8 +30,16 @@
      
 ![image](https://user-images.githubusercontent.com/12990241/210845215-d18c788e-b11c-4ef3-a0b8-ea0e11576c7e.png)
  c). Check in the backend  - No logs found in SLG1 in ECC, the call is not coming into Backend
- d). Check Fiori Tile (Tcode) configuration => What is the System Alias used  => then to what RFC that system Alias is connected to?
-      
+ d). Check Fiori Tile (Tcode) configuration ( On FSE Open Fiori Admin => find the Catalog where this Catalog is based in (ZVIM_BC) => Go to Target Mapping => Select the tile => goto configuration button at the bottom => check the value for System Alias
+![image](https://user-images.githubusercontent.com/12990241/210848688-1efb898b-3e9b-4b58-a9dc-603e3fb1c5f6.png)
+
+ e). What is the System Alias used  => then to what RFC that system Alias(table /IWFND/V_DFSYAL) is connected to (SM59 RFC - DE6CLNT200_HTTPS )
+     the https rfc connection throwing this error but its not accurate, check the port, system name,...etc are accurate?
+![image](https://user-images.githubusercontent.com/12990241/210848971-956591c2-ff72-4a32-9b8e-12c838cf1bb9.png)
+
+     
+
+
 
 
 
