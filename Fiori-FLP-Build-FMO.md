@@ -1,11 +1,11 @@
 1. Create RFC Connections  1. for communication between ECC & FSE, 2. A Trusted connection for Open Text Back-end and Front End 3. RFC ending HTTPS for 
 ![image](https://user-images.githubusercontent.com/12990241/210812733-0624f2c9-7838-418b-bf1e-24443aad03d0.png)
 2. Maintain Customer System Aliases : /UI2/VC_SYSALIAS
-
 ![image](https://user-images.githubusercontent.com/12990241/210816367-4b0d169e-3756-429f-96db-fa350d08a4f7.png)
-3. Maintain : /UI2/V_SYSALIAS
 
+3. Maintain : /UI2/V_SYSALIAS
 ![image](https://user-images.githubusercontent.com/12990241/210816641-7219188d-a1f5-48be-8c03-7d7bf0b83586.png)
+
 4. Maintain : /UI2/V_ALIASMAP
 ![image](https://user-images.githubusercontent.com/12990241/210817186-36989871-7f0c-4169-9c21-6152934f3f3d.png)
 5. Maintain : /UI2/V_ALIASCAT
