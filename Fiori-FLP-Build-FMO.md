@@ -25,7 +25,13 @@
 8. When launching a tcode from FLP, getting Tcode not found, it seems this is not connecting to backend system (ECC); its launching tcode /OPT/VIM_V2 in FSE itself
 
    ![image](https://user-images.githubusercontent.com/12990241/210819513-7d243ca1-0e53-4e93-97a5-186da81af94a.png)
-  a). 
+  a). Check whether FSE is connected
+  b). Errors in Trx. SLG1 NO Service found in name space
+     
+![image](https://user-images.githubusercontent.com/12990241/210845215-d18c788e-b11c-4ef3-a0b8-ea0e11576c7e.png)
+ c). Check in the backend  - No logs found in SLG1 in ECC, the call is not coming into Backend
+ d). Check Fiori Tile (Tcode) configuration => What is the System Alias used  => then to what RFC that system Alias is connected to?
+      
 
 
 
