@@ -1,5 +1,6 @@
 1. Create RFC Connections  1. for communication between ECC & FSE, 2. A Trusted connection for Open Text Back-end and Front End 3. RFC ending HTTPS for 
 ![image](https://user-images.githubusercontent.com/12990241/210812733-0624f2c9-7838-418b-bf1e-24443aad03d0.png)
+![image](https://user-images.githubusercontent.com/12990241/214454761-d493ce02-7706-4762-b3b2-a46ed3c4f6d6.png)
 
 2. Maintain Customer System Aliases : /UI2/VC_SYSALIAS
 
