@@ -21,8 +21,8 @@
 
 ![image](https://user-images.githubusercontent.com/12990241/210820035-07a82750-f923-4776-a425-d597211cba34.png)
 
-7.
-8. When launching a tcode from FLP, getting Tcode not found, it seems this is not connecting to backend system (ECC); its launching tcode /OPT/VIM_V2 in FSE itself
+
+7. When launching a tcode from FLP, getting Tcode not found, it seems this is not connecting to backend system (ECC); its launching tcode /OPT/VIM_V2 in FSE itself
 
    ![image](https://user-images.githubusercontent.com/12990241/210819513-7d243ca1-0e53-4e93-97a5-186da81af94a.png)
   a). Check whether FSE is connected
@@ -36,6 +36,14 @@
  e). What is the System Alias used  => then to what RFC that system Alias(table /IWFND/V_DFSYAL) is connected to (SM59 RFC - DE6CLNT200_HTTPS )
      the https rfc connection throwing this error but its not accurate, check the port, system name,...etc are accurate?
 ![image](https://user-images.githubusercontent.com/12990241/210848971-956591c2-ff72-4a32-9b8e-12c838cf1bb9.png)
+ f). SAP Basis team has fixed RFC error above, and now we are getting 404 error, but its OK, we can assume the RFC is working OK.
+
+8. Check whether the Technical Catalogs Maintained in Back-end referenced in FSE. check sap note 2700282 - How to create an SAP GUI for HTML(WebGUI) tile 
+in Fiori Launchpad
+ a). The preferred method for maintaing transaction applications is using Fiori App Manager (Mass Maintenance tool in earlier releases; transaction MM_APP), and replicating the catalogs
+b). Back-end system :  Transaction MM_APP 
+    
+![image](https://user-images.githubusercontent.com/12990241/214425245-55dfafab-bf15-457d-aa63-91e35d3b396f.png)
 
      
 
