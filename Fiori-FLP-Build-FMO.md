@@ -22,7 +22,7 @@
 
 ![image](https://user-images.githubusercontent.com/12990241/210820035-07a82750-f923-4776-a425-d597211cba34.png)
 
-
+## Troubleshooting
 7. When launching a tcode from FLP, getting Tcode not found, it seems this is not connecting to backend system (ECC); its launching tcode /OPT/VIM_V2 in FSE itself
 
    ![image](https://user-images.githubusercontent.com/12990241/210819513-7d243ca1-0e53-4e93-97a5-186da81af94a.png)
@@ -46,7 +46,18 @@ b). Back-end system :  Transaction MM_APP
     
 ![image](https://user-images.githubusercontent.com/12990241/214425245-55dfafab-bf15-457d-aa63-91e35d3b396f.png)
 
-     
+Transaction:/UI2/FLIA.
+![image](https://user-images.githubusercontent.com/12990241/215517420-77313589-5e1c-4bee-bf03-b28e32d037ea.png)
+-----------------
+have you maintained in /UI2/V_ALIASMAP - enter the client, system alias from target mapping and RFC connection. SM59 RFC connection will then be the rfc connection with _HTTP. E.g. Target mapping as S4FIN so you would have the Client + S4FIN + SID in the table and then you would have SID_HTTPS as your RFC in SM59.
+
+Semantic object can be tidied up via /UI2/SEMOBJ (customer semantic object transaction) but it won't be causing system alias issue.
+table : /ui2/semobj_sap 
+----------------
+
+
+ 
+    
 
 
 
