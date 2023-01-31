@@ -2,18 +2,27 @@
 ![image](https://user-images.githubusercontent.com/12990241/210812733-0624f2c9-7838-418b-bf1e-24443aad03d0.png)
 ![image](https://user-images.githubusercontent.com/12990241/214454761-d493ce02-7706-4762-b3b2-a46ed3c4f6d6.png)
 
-2. Maintain Customer System Aliases : /UI2/VC_SYSALIAS
+## System Aliases
 
-![image](https://user-images.githubusercontent.com/12990241/210816367-4b0d169e-3756-429f-96db-fa350d08a4f7.png)
+1.Maintain /IWFND/V_DFSYAL - "System Alias"  for "Destination Finder"**
 
-3. Maintain : /UI2/V_SYSALIAS
+Latest: 20230131:
+![image](https://user-images.githubusercontent.com/12990241/215899675-3ee23a3c-75d0-44ad-ba57-b24bda96e4da.png)
 
-New: ECCDE6SYSH
+Old:
+![image](https://user-images.githubusercontent.com/12990241/210820035-07a82750-f923-4776-a425-d597211cba34.png)
 
+2. Maintain : /UI2/V_SYSALIAS - FLP System Alias**
+    New: ECCDE6SYSH
 
 ![image](https://user-images.githubusercontent.com/12990241/210816641-7219188d-a1f5-48be-8c03-7d7bf0b83586.png)
 
-4. Maintain : /UI2/V_ALIASMAP
+3. Maintain  /UI2/VC_SYSALIAS  - UI2: Customer System Aliases
+New: ECCDE6SYSC
+
+![image](https://user-images.githubusercontent.com/12990241/210816367-4b0d169e-3756-429f-96db-fa350d08a4f7.png)
+
+4. Maintain : /UI2/V_ALIASMAP - UI2: Maintenance of System Alias Mapping
 
 ![image](https://user-images.githubusercontent.com/12990241/210817186-36989871-7f0c-4169-9c21-6152934f3f3d.png)
 
@@ -21,13 +30,7 @@ New: ECCDE6SYSH
 
 ![image](https://user-images.githubusercontent.com/12990241/210817543-785c0a2c-415c-445c-9be6-18de5e597dff.png)
 
-6. Maintain /IWFND/V_DFSYAL
-
-New: 20230131:
-![image](https://user-images.githubusercontent.com/12990241/215899675-3ee23a3c-75d0-44ad-ba57-b24bda96e4da.png)
-
-Old:
-![image](https://user-images.githubusercontent.com/12990241/210820035-07a82750-f923-4776-a425-d597211cba34.png)
+6. 
 
 ## Troubleshooting
 7. When launching a tcode from FLP, getting Tcode not found, it seems this is not connecting to backend system (ECC); its launching tcode /OPT/VIM_V2 in FSE itself
