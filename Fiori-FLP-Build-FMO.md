@@ -20,6 +20,10 @@
 
 6. Maintain /IWFND/V_DFSYAL
 
+New: 20230131:
+![image](https://user-images.githubusercontent.com/12990241/215899675-3ee23a3c-75d0-44ad-ba57-b24bda96e4da.png)
+
+Old:
 ![image](https://user-images.githubusercontent.com/12990241/210820035-07a82750-f923-4776-a425-d597211cba34.png)
 
 ## Troubleshooting
