@@ -8,6 +8,9 @@
 
 3. Maintain : /UI2/V_SYSALIAS
 
+New: ECCDE6SYSH
+
+
 ![image](https://user-images.githubusercontent.com/12990241/210816641-7219188d-a1f5-48be-8c03-7d7bf0b83586.png)
 
 4. Maintain : /UI2/V_ALIASMAP
