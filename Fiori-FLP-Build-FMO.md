@@ -65,7 +65,15 @@ Semantic object can be tidied up via /UI2/SEMOBJ (customer semantic object trans
 table : /ui2/semobj_sap 
 ----------------
 
+https://answers.sap.com/questions/711786/transaction-unknown-error-in-fiori.html
+SAP Notes: 
 
+Transaction <<<<>>> unknown
+1. SAP Note 2522968, 3088123
+https://blogs.sap.com/2017/01/20/fiori-remote-content-in-backend-catalogs-technical-base/
+
+sap fiori might be temporarily down or it may have moved permanently to a new web address.
+SAP Note: 2622053, 2510639
  
     
 
