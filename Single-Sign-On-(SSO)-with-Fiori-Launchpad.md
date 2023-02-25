@@ -183,5 +183,7 @@ rdisp/autothtime | Yes | 60 | 60 | Parameter   : rdisp/autothtime     Short text
 Error while downloading the metafile from SAML2 
 ![image](https://user-images.githubusercontent.com/12990241/201705177-13aa87f9-1644-499a-acef-5d7b405dc4a5.png)
 
-    
+## Troubleshooting
+1. Disable SAML2 : saml2=disabled  
+   Ex. https://my30xxxxx.s4hana.ondemand.com/sap/opu/odata/sap/CUAN_IMPORT_SRV/$metadata?saml2=disabled  
 
