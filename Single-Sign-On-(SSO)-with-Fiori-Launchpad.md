@@ -186,5 +186,11 @@ Error while downloading the metafile from SAML2
 ## [Troubleshooting](https://wiki.scn.sap.com/wiki/display/Security/Troubleshooting+SAML+2.0+Scenarios)
 1. Disable SAML2 : saml2=disabled  
    Ex. https://my30xxxxx.s4hana.ondemand.com/sap/opu/odata/sap/CUAN_IMPORT_SRV/$metadata?saml2=disabled  
-2. 
+2. SE38 : SEC_TRACE_ANALYZER , refer SAP Note : 2181120
+    
+![image](https://user-images.githubusercontent.com/12990241/221370480-54c9ec77-8e7e-432a-aa48-4215be932e72.png)
+3. Server Traces : SM51, SM50
+4. ICM Trace : SMICM
+5. HTTP Trace : You can capture HTTP traffic using tools like HTTPWatch, Fiddler or SAML Tracer.
+
 
