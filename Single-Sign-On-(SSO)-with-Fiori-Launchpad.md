@@ -186,8 +186,7 @@ Error while downloading the metafile from SAML2
 ## [Troubleshooting](https://wiki.scn.sap.com/wiki/display/Security/Troubleshooting+SAML+2.0+Scenarios)
 1. Disable SAML2 : saml2=disabled  
    Ex. https://my30xxxxx.s4hana.ondemand.com/sap/opu/odata/sap/CUAN_IMPORT_SRV/$metadata?saml2=disabled  
-2. SE38 : SEC_TRACE_ANALYZER , refer SAP Note : 2181120
-    
+   
 ![image](https://user-images.githubusercontent.com/12990241/221370480-54c9ec77-8e7e-432a-aa48-4215be932e72.png)
 3. Server Traces : SM51, SM50
 4. ICM Trace : SMICM
@@ -202,3 +201,6 @@ Error while downloading the metafile from SAML2
 9. [2611606 - AS Java SAML Configuration - Service Provider endpoint ACS could not redirect to original application URL](https://me.sap.com/support/search/2611606)
 10. [2260036 - Service Provider ACS endpoint has no default entrance location configured](https://me.sap.com/notes/2260036)
 11. 2257220 - Validation of destination in SAML2 response is not correct[saml.png](https://answers.sap.com/storage/attachments/29875-saml.png)
+12. SE38 : SEC_TRACE_ANALYZER , refer SAP Note : 2181120
+![image](https://user-images.githubusercontent.com/12990241/221710535-44fa5da7-e356-4955-adfd-5d1020fd298e.png)
+![image](https://user-images.githubusercontent.com/12990241/221710684-9449cfad-6664-4247-a17a-2f38337115e0.png)
