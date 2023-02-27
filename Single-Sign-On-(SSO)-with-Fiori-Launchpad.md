@@ -193,4 +193,5 @@ Error while downloading the metafile from SAML2
 4. ICM Trace : SMICM
 5. HTTP Trace : You can capture HTTP traffic using tools like HTTPWatch, Fiddler or SAML Tracer.
 
+6. Issue The Assertion Consumer Service (ACS) URL is NOT directing your IdP where to send its SAML Response after authenticating a user.
 
