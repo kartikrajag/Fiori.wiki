@@ -194,4 +194,11 @@ Error while downloading the metafile from SAML2
 5. HTTP Trace : You can capture HTTP traffic using tools like HTTPWatch, Fiddler or SAML Tracer.
 
 6. Issue The Assertion Consumer Service (ACS) URL is NOT directing your IdP where to send its SAML Response after authenticating a user.
+7. Below SICF service needs to be activated
+   
+![image](https://user-images.githubusercontent.com/12990241/221659425-1b7da935-8fb6-4586-bceb-0f5ab51d2d46.png)
 
+8. [SAML acs end point not redirecting to https as expected](https://answers.sap.com/questions/176345/saml-acs-end-point-not-redirecting-to-https-as-exp.html)
+9. [2611606 - AS Java SAML Configuration - Service Provider endpoint ACS could not redirect to original application URL](https://me.sap.com/support/search/2611606)
+10. [2260036 - Service Provider ACS endpoint has no default entrance location configured](https://me.sap.com/notes/2260036)
+11. 2257220 - Validation of destination in SAML2 response is not correct[saml.png](https://answers.sap.com/storage/attachments/29875-saml.png)
