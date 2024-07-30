@@ -49,4 +49,4 @@ key
     and ( orders.erdat >= :P_FRODT and orders.erdat <= :P_TODAT )
 
 Testing:
-URL : http://vsapde1ai01.sap.orioncarbons.net:8000/sap/opu/odata/sap/ZKR_CAPCOSTCRUNCHER_CDS/$metadata
+URL : http://<server>:8000/sap/opu/odata/sap/ZKR_CAPCOSTCRUNCHER_CDS/$metadata
